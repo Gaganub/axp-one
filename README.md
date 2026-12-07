@@ -2,6 +2,7 @@
 
 Live product: **[axp.one](https://axp.one)**. Updated 7 October 2026 (Singapore).
 
+
 Advertisers create a campaign, supply context hints, approve a Sponsored card and
 fund a Solana Devnet payment channel. A publisher requests an ad alongside its
 independent answer. ContextHint evidence informs Jev’s fit and intent judgments;
