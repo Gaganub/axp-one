@@ -2,6 +2,7 @@
 
 Live product: **[axp.one](https://axp.one)**. Updated 7 October 2026 (Singapore).
 
+Demo: https://drive.google.com/drive/u/1/folders/1au-6oYH99irpmBv2oYs_V4l42dHoN_Xh
 
 Advertisers create a campaign, supply context hints, approve a Sponsored card and
 fund a Solana Devnet payment channel. A publisher requests an ad alongside its
